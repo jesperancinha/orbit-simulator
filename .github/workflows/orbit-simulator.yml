@@ -2,7 +2,7 @@ name: orbit-simulator
 
 on:
   push:
-    branches: [ master ]
+    branches: [ main ]
 
 jobs:
   build:
